@@ -12,6 +12,6 @@ class program
     static void Main()
     {
         Playlist playList = new Playlist()
-        playList.adds("Song A");
+        playList.ThisAddsASong("Song A");
     }
 }
