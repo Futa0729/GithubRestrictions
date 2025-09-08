@@ -11,7 +11,7 @@ class PlayList
     public const decimal PI = 3.14m;
 
 
-    public void ThisIsAddingASong(string name)
+    public void AddSong(string name)
     {
         Console.WriteLine("Added: " + name);
 
