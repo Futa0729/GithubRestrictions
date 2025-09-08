@@ -1,3 +1,17 @@
 ﻿using System;
-class pl { public void adds(string n) { Console.WriteLine("Added: " + n); } }
-class program { static void Main() { pl p = new pl();p.adds("Song A"); } }
+class Playlist
+{
+    public void ThisAddsASong(string songTitle)
+    {
+        Console.WriteLine("Added: " + songTitle); 
+    }
+}
+
+class program
+{
+    static void Main()
+    {
+        Playlist playList = new Playlist()
+        playList.adds("Song A");
+    }
+}
